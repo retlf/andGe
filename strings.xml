@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Геометрический калькулятор</string>
+    <string name="login">Введите логин</string>
+    <string name="password">Введите пароль</string>
+    <string name="registration">Регистрация</string>
+    <string name="choice">Выбор фигуры</string>
+    <string name="choice_figure">Выберите фигуру</string>
+    <string name="data">Введите данные для расчета</string>
+    <string name="count">Выполнить расчет</string>
+    <string name="result">Результат вычисления</string>
+    <string name="res">РЕЗУЛЬТАТ</string>
+    <string name="name">Название выбранной фигуры</string>
+</resources>

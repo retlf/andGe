@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainFragment"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/blue">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/choice"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:layout_marginTop="22dp"
+        android:textAlignment="center"
+        />
+    <ImageView
+        android:id="@+id/formula"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/circle"
+        android:layout_marginTop="23dp"
+        />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="27dp"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+        <Spinner
+            android:id="@+id/shapes"
+            android:layout_width="300dp"
+            android:layout_height="50dp"
+            android:background="@drawable/input"
+            android:hint="@string/choice_figure"
+            android:textSize="18sp"
+            android:padding="10dp"/>
+        <View
+            android:layout_width="280dp"
+            android:layout_height="2dp"
+            android:background="@color/black"
+            android:layout_marginTop="-10dp"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+        <EditText
+            android:id="@+id/data"
+            android:layout_width="300dp"
+            android:layout_height="50dp"
+            android:background="@drawable/input"
+            android:hint="@string/data"
+            android:textSize="18sp"
+            android:padding="10dp"/>
+        <View
+            android:layout_width="280dp"
+            android:layout_height="2dp"
+            android:background="@color/black"
+            android:layout_marginTop="-10dp"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/count_btn"
+        android:layout_width="330dp"
+        android:layout_height="50dp"
+        android:background="@drawable/btn"
+        android:layout_marginTop="40dp"
+        android:text="@string/count"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"/>
+
+</LinearLayout>
